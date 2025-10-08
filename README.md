@@ -1,5 +1,5 @@
 # 💫 About Me:
-💻 Computer Science Student @ Cairo University (Graduating 2026)<br>🚀 Aspiring DevOps Engineer | Passionate about Cloud, Automation & Scalable Systems<br>📍 Currently a DevOps Intern @ Banque Misr through Rowad Program with Sprints<br>🌱 Learning Docker, Kubernetes, AWS, Terraform, and CI/CD Pipelines<br>📫 Reach me at: abdallatoqa56@gmail.com
+💻 Computer Science Student @ Cairo University (Graduating 2026)<br>🚀 Aspiring DevOps Engineer | Passionate about Cloud, Automation & Scalable Systems<br>📍 Former DevOps Intern @ Banque Misr through Rowad Program with Sprints<br>🌱 Learning Docker, Kubernetes, AWS, Terraform, and CI/CD Pipelines<br>📫 Reach me at: abdallatoqa56@gmail.com
 
 
 # 💻 Tech Stack:
